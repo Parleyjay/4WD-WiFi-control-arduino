@@ -59,6 +59,8 @@ This project is a WiFi Controlled Robot Car built with Arduino. The robot create
 ## Files
 
 * `robot_wifi_control.ino` → Main Arduino code
+* <img width="1280" height="960" alt="photo_2026-04-29_10-16-26" src="https://github.com/user-attachments/assets/fa9c6e7d-b6af-4658-b596-463e2999988f" />
+* https://github.com/user-attachments/assets/6db50816-9e08-4633-8b64-d1972329afc4
 
 ## Future Improvements
 
